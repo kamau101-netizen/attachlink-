@@ -1,0 +1,11 @@
+
+  # Internship Opportunity Platform
+
+  This is a code bundle for Internship Opportunity Platform. The original project is available at https://www.figma.com/design/BdJGZ7toTc8YEO6FYyJwKt/Internship-Opportunity-Platform.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
